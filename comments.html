@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Comments | Shahrezah</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* HANGING COMMENTS TITLE */
+        .hanging-title {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 0 auto 45px;
+            padding: 0 10px;
+        }
+
+        .letter {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            animation: gentleSwing 3s ease-in-out infinite alternate;
+            transform-origin: top center;
+        }
+
+        .letter:nth-child(even) {
+            animation-delay: 0.4s;
+        }
+
+        .letter:nth-child(3n) {
+            animation-delay: 0.8s;
+        }
+
+        .string {
+            width: 3px;
+            height: 42px;
+            background: linear-gradient(#2563eb, #93c5fd);
+            border-radius: 5px;
+        }
+
+        .string::after {
+            content: "";
+            display: block;
+            width: 13px;
+            height: 13px;
+            border: 2px solid #4b83d1;
+            border-radius: 50%;
+            background: #dbeafe;
+            position: relative;
+            left: -7px;
+            top: 35px;
+        }
+
+        .letter-box {
+            width: 65px;
+            height: 72px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(145deg, #ffffff, #eaf3ff);
+            border: 3px solid #a8caff;
+            border-radius: 15px;
+            color: #2459a6;
+            font-size: 30px;
+            font-weight: 800;
+            box-shadow: 0 6px 12px rgba(37,99,235,0.20);
+            position: relative;
+        }
+
+        .letter-box::before {
+            content: "";
+            position: absolute;
+            inset: 5px;
+            border: 1px dashed #b7d1f5;
+            border-radius: 9px;
+            pointer-events: none;
+        }
+
+        @keyframes gentleSwing {
+            from { transform: rotate(-2deg); }
+            to { transform: rotate(2deg); }
+        }
+
+        /* MATCHING SOFT BLUE BACKGROUND */
+        body.comments-page {
+            background-color: #f1f6ff !important;
+            background-image:
+                radial-gradient(circle at 12% 15%, rgba(255,255,255,0.95) 0 35px, transparent 36px),
+                radial-gradient(circle at 88% 25%, rgba(196,213,255,0.35) 0 65px, transparent 66px),
+                radial-gradient(circle at 20% 75%, rgba(255,255,255,0.8) 0 45px, transparent 46px),
+                radial-gradient(circle at 90% 85%, rgba(196,213,255,0.35) 0 55px, transparent 56px),
+                linear-gradient(135deg, #f1f6ff, #eef2ff) !important;
+            background-attachment: fixed !important;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* REMOVE LARGE BLUE COMMENTS HEADER */
+        body.comments-page .comments-header {
+            background: transparent !important;
+            background-image: none !important;
+            box-shadow: none !important;
+            border: none !important;
+            border-radius: 0 !important;
+            width: 100% !important;
+            max-width: none !important;
+            min-height: 0 !important;
+            height: auto !important;
+            padding: 0 !important;
+            margin: 0 auto 35px !important;
+            text-align: center;
+        }
+
+        body.comments-page .comments-header h1 {
+            display: none !important;
+        }
+
+        /* SMALL WHITE INTRODUCTION FRAME */
+        .comments-intro {
+            display: block;
+            width: calc(100% - 30px);
+            max-width: 650px;
+            margin: 0 auto;
+            padding: 18px 25px;
+            background: rgba(255,255,255,0.88);
+            border: 2px solid #c7dcff;
+            border-radius: 16px;
+            box-shadow: 0 5px 18px rgba(37,99,235,0.10);
+            color: #54739e;
+            font-size: 14px;
+            line-height: 1.9;
+            text-align: center;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 650px) {
+            .hanging-title {
+                gap: 7px;
+                margin-bottom: 30px;
+            }
+
+            .string {
+                height: 28px;
+            }
+
+            .string::after {
+                top: 22px;
+            }
+
+            .letter-box {
+                width: 42px;
+                height: 48px;
+                font-size: 21px;
+                border-radius: 10px;
+            }
+
+            .comments-intro {
+                padding: 15px;
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body class="comments-page">
+
+    <!-- HANGING COMMENTS TITLE -->
+    <div class="hanging-title">
+        <div class="letter"><div class="string"></div><div class="letter-box">C</div></div>
+        <div class="letter"><div class="string"></div><div class="letter-box">O</div></div>
+        <div class="letter"><div class="string"></div><div class="letter-box">M</div></div>
+        <div class="letter"><div class="string"></div><div class="letter-box">M</div></div>
+        <div class="letter"><div class="string"></div><div class="letter-box">E</div></div>
+        <div class="letter"><div class="string"></div><div class="letter-box">N</div></div>
+        <div class="letter"><div class="string"></div><div class="letter-box">T</div></div>
+        <div class="letter"><div class="string"></div><div class="letter-box">S</div></div>
+    </div>
+
+    <!-- COMMENTS INTRODUCTION -->
+    <header class="comments-header">
+        <div class="comments-intro">
+            Share Your Thoughts Anonymously 💙
+        </div>
+    </header>
+
+    <main class="comments-container">
+
+        <div class="comments-card">
+            <h2>Leave a Comment</h2>
+            <p>Your identity will remain anonymous.</p>
+
+            <form id="commentForm">
+                <textarea id="commentInput"
+                    placeholder="Write your comment here..."
+                    rows="5" maxlength="500" required></textarea>
+
+                <button type="submit">Submit Comment</button>
+            </form>
+        </div>
+
+        <div class="comments-card">
+            <h2>Recent Comments</h2>
+            <div id="commentList">
+                <p>No comments yet. Be the first to comment!</p>
+            </div>
+        </div>
+
+        <a href="index.html" class="comments-back">
+            ← Back to Homepage
+        </a>
+
+    </main>
+
+    <footer class="comments-footer">
+        © 2026 My Personal Website. Designed by Shahrezah.
+    </footer>
+
+    <!-- ANONYMOUS COMMENT FUNCTION -->
+    <script>
+        const commentForm = document.getElementById("commentForm");
+        const commentInput = document.getElementById("commentInput");
+        const commentList = document.getElementById("commentList");
+
+        let comments = JSON.parse(
+            localStorage.getItem("anonymousComments") || "[]"
+        );
+
+        function displayComments() {
+            commentList.innerHTML = "";
+
+            if (comments.length === 0) {
+                commentList.textContent =
+                    "No comments yet. Be the first to comment!";
+                return;
+            }
+
+            comments.forEach(function(comment) {
+                const box = document.createElement("div");
+                box.className = "comment-item";
+
+                const name = document.createElement("h3");
+                name.textContent = "Anonymous";
+
+                const message = document.createElement("p");
+                message.textContent = comment.text;
+
+                const date = document.createElement("small");
+                date.textContent = comment.date;
+
+                box.appendChild(name);
+                box.appendChild(message);
+                box.appendChild(date);
+
+                commentList.appendChild(box);
+            });
+        }
+
+        commentForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const text = commentInput.value.trim();
+
+            if (text === "") return;
+
+            comments.unshift({
+                text: text,
+                date: new Date().toLocaleString()
+            });
+
+            localStorage.setItem(
+                "anonymousComments",
+                JSON.stringify(comments)
+            );
+
+            commentInput.value = "";
+            displayComments();
+        });
+
+        displayComments();
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

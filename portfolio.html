@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Shahrezah</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* HANGING PORTFOLIO TITLE */
+        .hanging-title {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 0 auto 45px;
+            padding: 0 10px;
+        }
+
+        .letter {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            animation: gentleSwing 3s ease-in-out infinite alternate;
+            transform-origin: top center;
+        }
+
+        .letter:nth-child(even) {
+            animation-delay: 0.4s;
+        }
+
+        .letter:nth-child(3n) {
+            animation-delay: 0.8s;
+        }
+
+        .string {
+            width: 3px;
+            height: 42px;
+            background: linear-gradient(#2563eb, #93c5fd);
+            border-radius: 5px;
+        }
+
+        .string::after {
+            content: "";
+            display: block;
+            width: 13px;
+            height: 13px;
+            border: 2px solid #4b83d1;
+            border-radius: 50%;
+            background: #dbeafe;
+            position: relative;
+            left: -7px;
+            top: 35px;
+        }
+
+        .letter-box {
+            width: 65px;
+            height: 72px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(145deg, #ffffff, #eaf3ff);
+            border: 3px solid #a8caff;
+            border-radius: 15px;
+            color: #2459a6;
+            font-size: 30px;
+            font-weight: 800;
+            box-shadow: 0 6px 12px rgba(37,99,235,0.20);
+            position: relative;
+        }
+
+        .letter-box::before {
+            content: "";
+            position: absolute;
+            inset: 5px;
+            border: 1px dashed #b7d1f5;
+            border-radius: 9px;
+            pointer-events: none;
+        }
+
+        @keyframes gentleSwing {
+            from { transform: rotate(-2deg); }
+            to { transform: rotate(2deg); }
+        }
+
+        /* PORTFOLIO INTRO FRAME */
+        .portfolio-header {
+            text-align: center;
+            margin: 0 auto 35px;
+            padding: 0 15px;
+        }
+
+        .portfolio-intro {
+            max-width: 650px;
+            margin: 0 auto;
+            padding: 18px 25px;
+            background: rgba(255,255,255,0.85);
+            border: 2px solid #c7dcff;
+            border-radius: 16px;
+            box-shadow: 0 5px 18px rgba(37,99,235,0.10);
+            color: #54739e;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        .portfolio-intro i {
+            color: #4b83d1;
+            margin-right: 7px;
+        }
+
+        /* MATCHING SOFT BLUE BACKGROUND */
+        body.portfolio-page {
+            background-color: #f1f6ff !important;
+            background-image:
+                radial-gradient(circle at 12% 15%, rgba(255,255,255,0.95) 0 35px, transparent 36px),
+                radial-gradient(circle at 88% 25%, rgba(196,213,255,0.35) 0 65px, transparent 66px),
+                radial-gradient(circle at 20% 75%, rgba(255,255,255,0.8) 0 45px, transparent 46px),
+                radial-gradient(circle at 90% 85%, rgba(196,213,255,0.35) 0 55px, transparent 56px),
+                linear-gradient(135deg, #f1f6ff, #eef2ff) !important;
+            background-attachment: fixed !important;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        @media (max-width: 650px) {
+            .hanging-title {
+                gap: 7px;
+                margin-bottom: 30px;
+            }
+
+            .string {
+                height: 28px;
+            }
+
+            .string::after {
+                top: 22px;
+            }
+
+            .letter-box {
+                width: 40px;
+                height: 48px;
+                font-size: 21px;
+                border-radius: 10px;
+            }
+
+            .portfolio-intro {
+                padding: 15px;
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body class="portfolio-page">
+
+<!-- HANGING PORTFOLIO TITLE -->
+<div class="hanging-title">
+    <div class="letter"><div class="string"></div><div class="letter-box">P</div></div>
+    <div class="letter"><div class="string"></div><div class="letter-box">O</div></div>
+    <div class="letter"><div class="string"></div><div class="letter-box">R</div></div>
+    <div class="letter"><div class="string"></div><div class="letter-box">T</div></div>
+    <div class="letter"><div class="string"></div><div class="letter-box">F</div></div>
+    <div class="letter"><div class="string"></div><div class="letter-box">O</div></div>
+    <div class="letter"><div class="string"></div><div class="letter-box">L</div></div>
+    <div class="letter"><div class="string"></div><div class="letter-box">I</div></div>
+    <div class="letter"><div class="string"></div><div class="letter-box">O</div></div>
+</div>
+
+<!-- PORTFOLIO INTRODUCTION -->
+<header class="portfolio-header">
+    <div class="portfolio-intro">
+        <i class="fas fa-folder-open"></i>
+        Welcome to my portfolio! This page showcases a collection of
+        projects and creative works that I have developed throughout
+        my Multimedia Technology studies. Each project represents my
+        learning experiences, creativity and interest in exploring
+        digital media, design and technology.
+    </div>
+</header>
+
+<main class="portfolio-container">
+
+    <section class="project-grid">
+
+        <div class="project-card">
+            <img src="images/website.png" alt="Personal Website">
+            <div class="project-info">
+                <h2>Personal Website</h2>
+                <p>A personal website developed using HTML, CSS and JavaScript to introduce myself and showcase my work.</p>
+                <span>HTML · CSS · JavaScript</span>
+                <a href="index.html" class="view-project">View Project →</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="images/ar.jpg" alt="Augmented Reality">
+            <div class="project-info">
+                <h2>Augmented Reality</h2>
+                <p>An interactive AR project using MindAR and Three.js to display animated 3D models.</p>
+                <span>MindAR · Three.js</span>
+                <a href="ar.html" class="view-project">View Project →</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="images/iot.jpg" alt="IoT Project">
+            <div class="project-info">
+                <h2>IoT Project</h2>
+                <p>A Room Air Quality Monitor project using ESP32 and sensors to monitor environmental conditions.</p>
+                <span>ESP32 · Sensors · IoT</span>
+                <a href="iot.html" class="view-project">View Project →</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="images/creative.jpg" alt="Creative Design">
+            <div class="project-info">
+                <h2>Creative Design</h2>
+                <p>A collection of multimedia and creative design works developed during my studies.</p>
+                <span>Multimedia · Graphic Design</span>
+                <a href="creative.html" class="view-project">View Project →</a>
+            </div>
+        </div>
+
+    </section>
+
+    <div class="page-navigation">
+        <a href="biodata.html" class="page-btn">← Back</a>
+        <a href="video.html" class="page-btn">Next →</a>
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2026 My Personal Website. Designed by Shahrezah.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
